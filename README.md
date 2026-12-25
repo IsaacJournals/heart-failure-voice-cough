@@ -2,6 +2,9 @@
 
 Code for: "An Optimized Multi Scale Rolling CNN TCN Acoustic Biomarker Fusion Network for Non Invasive Voice and Cough Based Heart Failure Detection".
 
+Archived release: https://doi.org/10.5281/zenodo.25635577
+
+
 ## Files
 - `HF_voice_cough_patient_level.ipynb`: main run (audit, features, baselines, proposed network, ablations, tables, figures).
 - `HF_augmentation_test.ipynb`: exploratory augmentation experiment; needs the outputs of the main run.
