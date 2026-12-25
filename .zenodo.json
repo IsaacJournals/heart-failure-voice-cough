@@ -1,0 +1,36 @@
+{
+  "title": "Code and summary results for voice and cough based heart failure detection",
+  "description": "Code (two Colab notebooks and figure scripts) and summary result tables for the manuscript 'An Optimized Multi Scale Rolling CNN TCN Acoustic Biomarker Fusion Network for Non Invasive Voice and Cough Based Heart Failure Detection'. Patient recordings, patient-level predictions and data splits are not included.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Jothilakshmi, T.",
+      "affiliation": "Puducherry Technological University, Puducherry, India"
+    },
+    {
+      "name": "Sathiyamurthy, K.",
+      "affiliation": "Puducherry Technological University, Puducherry, India"
+    },
+    {
+      "name": "Satheesh, Santhosh",
+      "affiliation": "Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER), Puducherry, India"
+    },
+    {
+      "name": "Kabilan, R.",
+      "affiliation": "Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER), Puducherry, India"
+    },
+    {
+      "name": "Ayas, K.",
+      "affiliation": "Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER), Puducherry, India"
+    }
+  ],
+  "keywords": [
+    "heart failure",
+    "voice analysis",
+    "cough sounds",
+    "acoustic biomarkers"
+  ]
+}

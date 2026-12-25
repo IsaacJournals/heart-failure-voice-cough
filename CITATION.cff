@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this software as below."
+title: "Code and summary results for voice and cough based heart failure detection"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: "Jothilakshmi"
+    given-names: "T."
+    affiliation: "Puducherry Technological University, Puducherry, India"
+  - family-names: "Sathiyamurthy"
+    given-names: "K."
+    affiliation: "Puducherry Technological University, Puducherry, India"
+  - family-names: "Satheesh"
+    given-names: "Santhosh"
+    affiliation: "Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER), Puducherry, India"
+  - family-names: "Kabilan"
+    given-names: "R."
+    affiliation: "Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER), Puducherry, India"
+  - family-names: "Ayas"
+    given-names: "K."
+    affiliation: "Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER), Puducherry, India"
